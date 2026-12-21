@@ -1,3 +1,5 @@
+Single-view depth/height estimation frontend, built for Smart India Hackathon problem statement 26175 (ISRO, Department of Space).
+
 Everything backend-related is isolated in lib/api.ts. Three functions are stubbed there:
 submitImageForProcessing(file, previewUrl)
 getProcessingStatus(jobId)
